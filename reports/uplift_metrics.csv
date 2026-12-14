@@ -1,0 +1,5 @@
+model,uplift@30%,qini_auc,uplift_auc
+S-Learner,0.0917,0.0814,0.0376
+T-Learner,0.0778,0.0599,0.0275
+Class Transformation,0.0769,0.0378,0.0179
+Risk-based (lapse risk),0.0724,0.0316,0.0143

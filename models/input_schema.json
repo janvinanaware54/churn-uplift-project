@@ -1,0 +1,143 @@
+{
+  "numeric": {
+    "tenure": {
+      "min": 0.0,
+      "max": 72.0,
+      "median": 29.0
+    },
+    "MonthlyCharges": {
+      "min": 18.25,
+      "max": 118.75,
+      "median": 70.35
+    },
+    "TotalCharges": {
+      "min": 18.8,
+      "max": 8684.8,
+      "median": 1397.475
+    },
+    "SeniorCitizen": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0
+    }
+  },
+  "categorical": {
+    "gender": {
+      "options": [
+        "Female",
+        "Male"
+      ],
+      "mode": "Male"
+    },
+    "Partner": {
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "Dependents": {
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "PhoneService": {
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "mode": "Yes"
+    },
+    "MultipleLines": {
+      "options": [
+        "No",
+        "No phone service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "InternetService": {
+      "options": [
+        "DSL",
+        "Fiber optic",
+        "No"
+      ],
+      "mode": "Fiber optic"
+    },
+    "OnlineSecurity": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "OnlineBackup": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "DeviceProtection": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "TechSupport": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "StreamingTV": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "StreamingMovies": {
+      "options": [
+        "No",
+        "No internet service",
+        "Yes"
+      ],
+      "mode": "No"
+    },
+    "Contract": {
+      "options": [
+        "Month-to-month",
+        "One year",
+        "Two year"
+      ],
+      "mode": "Month-to-month"
+    },
+    "PaperlessBilling": {
+      "options": [
+        "No",
+        "Yes"
+      ],
+      "mode": "Yes"
+    },
+    "PaymentMethod": {
+      "options": [
+        "Bank transfer (automatic)",
+        "Credit card (automatic)",
+        "Electronic check",
+        "Mailed check"
+      ],
+      "mode": "Electronic check"
+    }
+  },
+  "best_model": "XGBoost"
+}
